@@ -1,0 +1,10 @@
+DFS,BFS decrease and conquer, tsp, job assignment, topological sorting, 
+binary search, insertion sort, selection sort, bubble sort, sequential sort,gcd(m,m%n), string matching,
+
+
+3rd 
+
+merge sort,master theorem, quick sort, avl tree, bst, 2 3 tree, heap construction algo, Maximum Key Deletion from a heap, horsepool, hashing
+
+4th
+ DP concept, knapsack , knapsack problem concept with memory function concept, knapsack 01, warshal algo, floyd algo, spanning tree, prims algo, krushkal, dijkstra, huffman
